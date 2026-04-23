@@ -1,0 +1,14 @@
+{
+  "name": "secure-todo-app-local",
+  "version": "1.0.0",
+  "description": "Secure Todo API with Docker, PostgreSQL, Redis cache and Traefik - Local development",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",     
+    "pg": "^8.14.0",          
+    "ioredis": "^5.6.0"       
+  }
+}
