@@ -1,6 +1,6 @@
 # SimpleApiDockerDeployment
 
-A secure, containerized REST APIacting as a simple database
+A secure, containerized REST API acting as a simple database
 This project was a way for me to keep practicing during my break and demonstrates good Docker security practices.
 
 ## Tools used
